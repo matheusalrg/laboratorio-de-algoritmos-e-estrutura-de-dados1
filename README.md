@@ -7,7 +7,7 @@ Repositório criado para armazenar os projetos da disciplina de laboratório de 
 </div>
 
 # PEX1241 - Laboratório de Algoritmos e Estrutura de dados I
-###### Professor: Cibely
+###### Professor: Rosana Cibely
 
 #### Bacharelado Interdisciplinar em Tecnologia da Informação - UFERSA
 
