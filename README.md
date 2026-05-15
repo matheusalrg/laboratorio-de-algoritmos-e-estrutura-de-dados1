@@ -6,7 +6,7 @@ Repositório criado para armazenar os projetos da disciplina de laboratório de 
   <img src="https://raw.githubusercontent.com/roscibely/algorithms-and-data-structure/main/root/Ufersa.png" width="70" height="100">
 </div>
 
-# PEX1241 - Laboratório de Algoritmos e Estrutura de dados I
+# PEX1243 - Laboratório de Algoritmos e Estrutura de dados I
 ###### Professor: Rosana Cibely
 
 #### Bacharelado Interdisciplinar em Tecnologia da Informação - UFERSA
